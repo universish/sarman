@@ -9,3 +9,4 @@ Bu depo **GNU Affero General Public License v3.0 (AGPLv3)** ile lisanslanmışt�
 - **Zamanlanmış Tarama:** GitHub Actions üzerinden her 3 saatte bir (`30 */3 * * *`) çalışır.
 - **Harici Platform Taraması:** SourceHut ve bağımsız Git platformlarındaki açık kaynaklı projelerin sürümlerini tarar.
 - **Shard Çıktısı:** `external_shard.db` SQLite dosyasını `latest` release etiketi altında yayınlar ve `sarman..kedi` ana veritabanı deposuna girdi sağlar.
+
