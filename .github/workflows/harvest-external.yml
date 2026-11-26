@@ -37,3 +37,4 @@ jobs:
           files: output/external_shard.db
           draft: false
           prerelease: false
+
